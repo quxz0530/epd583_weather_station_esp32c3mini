@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "reference_lib/font/MiSans16.c"
+        "reference_lib/font/MiSans24.c"
+        "reference_lib/font/MiSans36.c"
+        "reference_lib/font/MiSans48.c"
+        "reference_lib/font/MiSans_number64.c"
+        "reference_lib/font/qweathericon36.c"
+        "reference_lib/weather_station/weather_data.cpp"
+        "reference_lib/time_api/time_api.cpp"
+        "reference_lib/time_api/wannianli.cpp"
+    INCLUDE_DIRS
+        "."
+        "reference_lib/weather_station"
+        "reference_lib/time_api"
+        "reference_lib/font"
+        "reference_lib/bmp"
+    REQUIRES
+        arduino-esp32
+        arduino_libs
+        nvs_flash
+)
